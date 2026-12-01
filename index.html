@@ -35,13 +35,11 @@ p{max-width:60ch;margin:0 0 1em}
 .lead{font-size:1.1rem;color:var(--muted)}
 .hero{padding:72px 0 88px}
 .hero-h{position:relative;display:inline-block}
-.script{position:absolute;right:-4%;bottom:-.55em;font-family:Yellowtail,cursive;color:var(--red);font-size:clamp(2.6rem,8vw,6rem);line-height:1;transform:rotate(-4deg);pointer-events:none;white-space:nowrap}
 .hero .row{display:flex;gap:20px 28px;flex-wrap:wrap;align-items:center;margin-top:64px}
 .split{display:grid;grid-template-columns:240px 1fr;gap:40px}
 .split>.mono{padding-top:.7rem}
 .progs{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
 .prog{padding:34px;background:var(--panel);border-radius:6px}
-
 .prog.main{background:var(--inv-bg);color:var(--inv-fg)}
 .prog.main .mono{color:var(--red)}
 .prog ul{list-style:none;margin:20px 0 28px;padding:0}
@@ -63,7 +61,7 @@ p{max-width:60ch;margin:0 0 1em}
 footer{background:var(--inv-bg);color:var(--inv-fg);padding:26px 0 36px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 footer .mono{color:inherit;opacity:.7}
-@media(max-width:860px){.split{grid-template-columns:1fr;gap:6px}.progs{grid-template-columns:1fr}.lv{grid-template-columns:100px 1fr;gap:4px 16px}.lv p{grid-column:2}.two{columns:1}section{padding:60px 0}.prog{padding:26px}.script{right:0;bottom:-.7em}.hero .row{margin-top:72px}}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:6px}.progs{grid-template-columns:1fr}.lv{grid-template-columns:100px 1fr;gap:4px 16px}.lv p{grid-column:2}.two{columns:1}section{padding:60px 0}.prog{padding:26px}.hero .row{margin-top:72px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -189,7 +187,7 @@ footer .mono{color:inherit;opacity:.7}
 
 <script>
 // Troque pelo link real do Calendly:
-var CALENDLY_URL = "https://calendly.com/higherenglish";
+var CALENDLY_URL = "https://calendly.com/anairiscarneiro";
 document.querySelectorAll("a.cta").forEach(function(a){a.href = CALENDLY_URL;});
 </script>
 </body>
