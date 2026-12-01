@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Higher English – Inglês para quem quer ir mais longe na carreira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f4;--fg:#111;--panel:#fff;--line:#111;--soft:#d9d9d4;--red:#d90000;--muted:#505050;--inv-bg:#111;--inv-fg:#f6f6f4;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111;--fg:#f4f4f2;--panel:#191919;--line:#f4f4f2;--soft:#333;--red:#ff2a2a;--muted:#b5b5b0;--inv-bg:#f4f4f2;--inv-fg:#111;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111;--fg:#f4f4f2;--panel:#191919;--line:#f4f4f2;--soft:#333;--red:#ff2a2a;--muted:#b5b5b0;--inv-bg:#f4f4f2;--inv-fg:#111;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 Poppins,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.02em;color:var(--muted)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--soft)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:500;line-height:1.05;text-decoration:none;color:inherit}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:600;text-decoration:none;padding:15px 26px;border:0;border-radius:4px;transition:background .15s,color .15s;font-size:.95rem}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.btn.sm{padding:9px 16px;box-shadow:none;font-size:.85rem}
+.btn.sm:hover{transform:none;background:var(--fg);color:var(--bg)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+section{padding:84px 0;border-bottom:1px solid var(--soft)}
+h1,h2,h3{margin:0 0 .5em;letter-spacing:-.025em;line-height:1.05}
+h1{font-size:clamp(2.5rem,7.2vw,5.4rem);font-weight:700;max-width:16ch}
+h2{font-size:clamp(1.8rem,3.8vw,2.7rem);font-weight:700}
+h3{font-size:1.4rem;font-weight:600;letter-spacing:-.015em}
+p{max-width:60ch;margin:0 0 1em}
+.lead{font-size:1.1rem;color:var(--muted)}
+.hero{padding:72px 0 88px}
+.hero-h{position:relative;display:inline-block}
+.script{position:absolute;right:-4%;bottom:-.55em;font-family:Yellowtail,cursive;color:var(--red);font-size:clamp(2.6rem,8vw,6rem);line-height:1;transform:rotate(-4deg);pointer-events:none;white-space:nowrap}
+.hero .row{display:flex;gap:20px 28px;flex-wrap:wrap;align-items:center;margin-top:64px}
+.split{display:grid;grid-template-columns:240px 1fr;gap:40px}
+.split>.mono{padding-top:.7rem}
+.progs{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+.prog{padding:34px;background:var(--panel);border-radius:6px}
+
+.prog.main{background:var(--inv-bg);color:var(--inv-fg)}
+.prog.main .mono{color:var(--red)}
+.prog ul{list-style:none;margin:20px 0 28px;padding:0}
+.prog li{padding:9px 0;border-top:1px solid var(--soft);font-size:.95rem}
+.prog.main li{border-color:#555}
+.levels{border-top:1px solid var(--soft)}
+.lv{display:grid;grid-template-columns:130px 280px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--soft);align-items:baseline}
+.lv b{font:500 1.6rem "IBM Plex Mono",monospace;color:var(--red)}
+.lv h3{margin:0}.lv p{margin:0;color:var(--muted)}
+.two{columns:2;column-gap:40px;list-style:none;margin:0;padding:0}
+.two li{break-inside:avoid;padding:14px 0;border-top:1px solid var(--soft)}
+.method{background:var(--inv-bg);color:var(--inv-fg)}
+.method .mono{color:var(--red)}
+.method .big{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:600;line-height:1.15;letter-spacing:-.02em;max-width:22ch;margin-bottom:28px}
+.method p{color:inherit;opacity:.85}
+.who{list-style:none;margin:0;padding:0;border-top:1px solid var(--soft)}
+.who li{padding:16px 0;border-bottom:1px solid var(--soft);font-weight:500}
+.final{border-bottom:0}
+footer{background:var(--inv-bg);color:var(--inv-fg);padding:26px 0 36px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer .mono{color:inherit;opacity:.7}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:6px}.progs{grid-template-columns:1fr}.lv{grid-template-columns:100px 1fr;gap:4px 16px}.lv p{grid-column:2}.two{columns:1}section{padding:60px 0}.prog{padding:26px}.script{right:0;bottom:-.7em}.hero .row{margin-top:72px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Higher<br>English</a>
+<a class="btn sm cta" href="#" target="_blank" rel="noopener">Agendar aula diagnóstica</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<p class="mono">Inglês para quem quer ir mais longe na carreira. <span style="color:var(--red)">↗ Go higher</span></p>
+<div class="hero-h"><h1>Seu inglês precisa acompanhar suas ambições.</h1></div>
+<div class="row">
+<a class="btn cta" href="#" target="_blank" rel="noopener">Agendar aula diagnóstica gratuita</a>
+<p class="lead" style="margin:0;max-width:44ch">Aprenda inglês para crescer na carreira, conquistar oportunidades internacionais e se comunicar com confiança. Mesmo começando do zero.</p>
+</div>
+</div></section>
+
+<section id="sobre"><div class="wrap split">
+<span class="mono">Sobre</span>
+<div>
+<h2>Sobre a Higher English</h2>
+<p>A Higher English é uma escola de inglês online especializada no desenvolvimento linguístico e profissional de adultos.</p>
+<p>Combinamos o aprendizado estruturado do idioma com situações reais do ambiente profissional, desenvolvendo as habilidades necessárias para uma carreira em um mundo globalizado.</p>
+<p><strong>Você não precisa saber inglês para começar a aprender Business English.</strong></p>
+</div></div></section>
+
+<section id="programas"><div class="wrap">
+<div class="split" style="margin-bottom:36px"><span class="mono">Programas</span><h2 style="margin:0">Nossos programas</h2></div>
+<div class="progs">
+<article class="prog main">
+<span class="mono">Programa principal</span>
+<h3 style="margin-top:8px">Business English Groups</h3>
+<p>Desenvolva seu inglês em um ambiente colaborativo, com profissionais que compartilham objetivos semelhantes aos seus.</p>
+<ul>
+<li>Turmas reduzidas de até 6 alunos</li>
+<li>Duas aulas semanais de 60 minutos</li>
+<li>Aulas online e ao vivo</li>
+<li>Turmas organizadas por nível de proficiência</li>
+<li>Material didático digital incluso</li>
+<li>Plano de estudos estruturado</li>
+<li>Atividades práticas e simulações profissionais</li>
+<li>Acompanhamento da evolução</li>
+</ul>
+<a class="btn cta" href="#" target="_blank" rel="noopener">Agendar aula diagnóstica gratuita</a>
+</article>
+<article class="prog">
+<span class="mono">Aulas particulares</span>
+<h3 style="margin-top:8px">Business English Immersion</h3>
+<p>Um programa intensivo de inglês particular, para profissionais que desejam acelerar o aprendizado com acompanhamento personalizado.</p>
+<ul>
+<li>Aulas particulares de segunda a sexta-feira</li>
+<li>Encontros diários de 30 minutos</li>
+<li>Aulas online e ao vivo</li>
+<li>Plano de estudos personalizado</li>
+<li>Vocabulário direcionado à sua área de atuação</li>
+<li>Preparação para entrevistas internacionais</li>
+<li>Simulações de reuniões e apresentações</li>
+<li>Acompanhamento individualizado</li>
+<li>Material didático digital incluso</li>
+</ul>
+<a class="btn ghost cta" href="#" target="_blank" rel="noopener">Agendar aula diagnóstica gratuita</a>
+</article>
+</div></div></section>
+
+<section id="niveis"><div class="wrap">
+<div class="split" style="margin-bottom:12px"><span class="mono">Níveis</span><div><h2>Business English desde o zero</h2><p class="lead">Não importa seu ponto de partida. Nosso programa é estruturado para desenvolver sua comunicação profissional de acordo com seu nível de inglês.</p></div></div>
+<div class="levels">
+<div class="lv"><b>A1–A2</b><h3>Business Foundations &amp; Essentials</h3><p>Comece do zero e construa autonomia. Aprenda a se apresentar, falar sobre sua profissão e sua rotina, compreender instruções e lidar com situações profissionais cotidianas.</p></div>
+<div class="lv"><b>B1–B2</b><h3>Business Professional</h3><p>Desenvolva confiança para participar de reuniões, entrevistas, apresentações e conversas profissionais em ambientes internacionais, com mais fluência e precisão.</p></div>
+<div class="lv"><b>C1</b><h3>Business Advanced</h3><p>Comunique-se com fluência e naturalidade em contextos profissionais complexos, como negociações, apresentações e discussões estratégicas com equipes internacionais.</p></div>
+</div></div></section>
+
+<section id="situacoes"><div class="wrap split">
+<span class="mono">Na prática</span>
+<div>
+<h2>Inglês para situações reais</h2>
+<p class="lead">Nosso programa prepara você para:</p>
+<ul class="two" style="margin-top:28px">
+<li>Participar de entrevistas internacionais</li>
+<li>Comunicar-se com equipes multiculturais</li>
+<li>Conduzir e participar de reuniões</li>
+<li>Realizar apresentações profissionais</li>
+<li>Escrever mensagens e e-mails</li>
+<li>Explicar projetos e responsabilidades</li>
+<li>Construir relacionamentos profissionais</li>
+<li>Buscar novas oportunidades de carreira</li>
+</ul></div></div></section>
+
+<section id="metodologia" class="method"><div class="wrap split">
+<span class="mono">Metodologia</span>
+<div>
+<p class="big">Inglês se aprende usando inglês.</p>
+<p>Nossa metodologia comunicativa integra gramática, vocabulário, pronúncia e conversação em situações reais.</p>
+<p>Cada aula possui um objetivo comunicativo específico, permitindo que você coloque em prática o conhecimento adquirido desde os primeiros encontros.</p>
+</div></div></section>
+
+<section id="publico"><div class="wrap split">
+<span class="mono">Público</span>
+<div>
+<h2>Para quem é a Higher?</h2>
+<ul class="who" style="margin-top:28px">
+<li>Profissionais de tecnologia</li>
+<li>Profissionais que buscam oportunidades internacionais</li>
+<li>Adultos que desejam aprender inglês do zero</li>
+<li>Pessoas em transição de carreira</li>
+<li>Profissionais que desejam crescer em suas áreas</li>
+<li>Pessoas que precisam desenvolver confiança para se comunicar em inglês</li>
+</ul></div></div></section>
+
+<section class="final" id="agendar"><div class="wrap split">
+<span class="mono">Próximo passo</span>
+<div>
+<h2>Seu próximo passo começa aqui</h2>
+<p class="lead">Agende uma aula diagnóstica gratuita para conhecer nossa metodologia, identificar seu nível de inglês e descobrir qual programa é mais adequado aos seus objetivos.</p>
+<p>Durante o encontro, vamos conhecer seu perfil, avaliar suas habilidades linguísticas e entender suas necessidades profissionais.</p>
+<a class="btn cta" href="#" target="_blank" rel="noopener">Agendar minha aula diagnóstica gratuita</a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span class="mono">higherenglish.online</span><span class="mono">Let’s talk de verdade.</span></div></footer>
+
+<script>
+// Troque pelo link real do Calendly:
+var CALENDLY_URL = "https://calendly.com/higherenglish";
+document.querySelectorAll("a.cta").forEach(function(a){a.href = CALENDLY_URL;});
+</script>
+</body>
+</html>
